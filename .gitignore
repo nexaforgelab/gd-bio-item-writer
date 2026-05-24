@@ -1,0 +1,26 @@
+.DS_Store
+Thumbs.db
+
+# Local editor and environment files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Package managers and build artifacts
+node_modules/
+dist/
+build/
+.venv/
+venv/
+
+# Local secrets
+.env
+.env.*
